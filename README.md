@@ -4,6 +4,8 @@
 
 **Discover the physics behind every calculation.**
 
+**Live application:** [Try QuantumLab](https://fadi-m-ebaid.github.io/fadi-michel-calculator/)
+
 QuantumLab helps physics students calculate photon energy and de Broglie wavelength, check their reasoning, and explore how changing an input affects the result. The calculator was chosen to make introductory quantum relationships tangible while providing a foundation for future learning tools.
 
 ## Application Preview
