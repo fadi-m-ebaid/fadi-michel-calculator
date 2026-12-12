@@ -2015,3 +2015,219 @@ Updated the disclosure in `README.md`.
 Created 1 todo
 
 Made changes.
+
+User: [Terminal 87dbd01d-b0ee-456b-9c48-685558f5b729 notification: command completed with exit code 1. The terminal has been cleaned up.]
+Terminal output:
+PS R:\FADI\KnowledgeCity\fadi-michel-calculator> npm.cmd run dev -- --host 127.0.0.1                        
+
+> quantum-learning-calculator@0.0.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v7.3.8  ready in 714 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+2:00:48 PM [vite] (client) hmr update /src/App.tsx
+2:00:48 PM [vite] (client) hmr update /src/App.tsx, /src/ResultPanel.tsx
+6:35:50 PM [vite] (client) hmr update /src/App.tsx
+6:42:56 PM [vite] (client) hmr update /src/App.tsx (x2)
+node:internal/fs/watchers:323
+    const error = new UVException({
+                  ^
+
+Error: EBUSY: resource busy or locked, watch 'R:\FADI\KnowledgeCity\fadi-michel-calculator\docs\images\Screenshot 2026-12-12 214148.png'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:3179:36)
+    at createFsWatchInstance (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:12958:16)
+    at setFsWatchListener (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13000:14)
+    at NodeFsHandler$1._watchWithNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13114:20)
+    at NodeFsHandler$1._handleFile (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13158:24)
+    at NodeFsHandler$1._addToNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13332:26)
+Emitted 'error' event on FSWatcher instance at:
+    at FSWatcher._handleError (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:14133:148)
+    at NodeFsHandler$1._addToNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13337:18) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'R:\\FADI\\KnowledgeCity\\fadi-michel-calculator\\docs\\images\\Screenshot 2026-12-12 214148.png',
+  filename: 'R:\\FADI\\KnowledgeCity\\fadi-michel-calculator\\docs\\images\\Screenshot 2026-12-12 214148.png'
+}
+
+Node.js v26.15.0
+
+
+GitHub Copilot: Updated todo list
+
+The development server stopped because Windows reported a locked screenshot file. I’ll restart it and check that the app is reachable.
+
+Ran terminal command: npm.cmd run dev -- --host 127.0.0.1
+
+Vite reports that it started again on port 5173. I’ll check the local response.
+
+Ran terminal command: (Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/').StatusCode
+
+The server is responding again. The underlying file lock was transiently avoided; no configuration was changed.
+
+
+
+The development server restarted and is responding at http://127.0.0.1:5173/. The file-lock error may recur.
+
+Created 1 todo
+
+User: [Terminal a0cdfe0f-2bdf-4b0f-a97c-22c7eb2282ec notification: command completed with exit code 1. The terminal has been cleaned up.]
+Terminal output:
+PS R:\FADI\KnowledgeCity\fadi-michel-calculator> npm.cmd run dev -- --host 127.0.0.1
+
+> quantum-learning-calculator@0.0.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v7.3.8  ready in 1001 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+node:internal/fs/watchers:323
+    const error = new UVException({
+                  ^
+
+Error: EBUSY: resource busy or locked, watch 'R:\FADI\KnowledgeCity\fadi-michel-calculator\docs\images\Screenshot 2026-12-12 214841.png'
+    at FSWatcher.<computed> (node:internal/fs/watchers:323:19)
+    at Object.watch (node:fs:3179:36)
+    at createFsWatchInstance (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:12958:16)
+    at setFsWatchListener (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13000:14)
+    at NodeFsHandler$1._watchWithNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13114:20)
+    at NodeFsHandler$1._handleFile (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13158:24)
+    at NodeFsHandler$1._addToNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13332:26)
+Emitted 'error' event on FSWatcher instance at:
+    at FSWatcher._handleError (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:14133:148)
+    at NodeFsHandler$1._addToNodeFs (file:///R:/FADI/KnowledgeCity/fadi-michel-calculator/node_modules/vite/dist/node/chunks/config.js:13337:18) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'R:\\FADI\\KnowledgeCity\\fadi-michel-calculator\\docs\\images\\Screenshot 2026-12-12 214841.png',
+  filename: 'R:\\FADI\\KnowledgeCity\\fadi-michel-calculator\\docs\\images\\Screenshot 2026-12-12 214841.png'
+}
+
+Node.js v26.15.0
+
+
+GitHub Copilot: Updated todo list
+
+The watcher failed again on a different screenshot. I’ll check whether Vite can exclude the documentation folder for this session without changing project files.
+
+Searched for regex `resolveChokidarOptions|ignored: \[` (`**/node_modules/vite/dist/node/chunks/config.js`), 3 results
+
+Read []()
+
+Vite exposes watcher options without requiring a configuration edit. I’ll confirm how its default exclusions combine with a temporary docs exclusion.
+
+Read [](), lines 16930 to 16962
+
+The temporary exclusion will be added to Vite’s normal watcher exclusions. I’ll start the server with that setting for this run only.
+
+Ran terminal command: node --input-type=module -e "import('vite').then(({createServer}) => createServer({server:{host:'127.0.0.1',watch:{ignored:['**/docs/**']}}}).then(async server => {await server.listen(); server.printUrls()}))"
+
+Vite is running with documentation files excluded from this session’s watcher. I’ll verify that it serves the application.
+
+Ran terminal command: (Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/src/App.tsx').StatusCode
+
+The server is responding, and no project files were changed. The exclusion applies only to this server session.
+
+
+
+Vite is running at http://127.0.0.1:5173/. For this session, it ignores the locked documentation folder; no files were changed.
+
+Created 2 todos
+
+User: I want to deploy QuantumLab to GitHub Pages.
+
+Repository: fadi-m-ebaid/fadi-michel-calculator
+
+Configure Vite and create a GitHub Actions workflow to build and deploy the application to GitHub Pages when changes are pushed to main.
+
+Requirements:
+- Keep local development working.
+- Use the correct repository base path.
+- Use Node.js 26.15.0, which we have verified.
+- Use npm ci for dependency installation.
+- Run the automated tests before deployment.
+- Deploy only the production build.
+- Use official GitHub Actions.
+- Do not add dependencies or change application functionality.
+
+Run the tests and production build locally.
+
+Do not commit or push anything. Report the changed files and verification results.
+
+GitHub Copilot: Updated todo list
+
+I’ll check the existing Vite configuration and repository workflows, then add a Pages deployment that preserves the local development URL.
+
+Ran terminal command: git status --short --untracked-files=all
+
+Searched for files matching `**/.github/workflows/*`, no matches
+
+Read []()
+
+Read []()
+
+Read []()
+
+There’s no existing workflow, and Vite currently builds for the domain root. I’ll set the repository base for builds and previews while keeping normal development at `/`, then verify the build.
+
+Generating patch (13 lines) in []()
+
+
+```
+
+```
+The Vite base-path change is in place. I’ll build it now to check the configuration and TypeScript types.
+
+Ran terminal command: npm.cmd run build
+
+The production build succeeds with the Pages base configured. I’ll add the official GitHub Pages workflow with tests before the build and deployment of `dist` only.
+
+Generating patch (44 lines) in []()
+
+
+```
+
+```
+The workflow is in place. I’ll run the full automated suite now, as the deployment workflow will.
+
+Ran terminal command: npm.cmd test
+
+All 118 tests pass. I’ll check the generated asset paths, workflow diagnostics, and the local development response.
+
+Ran terminal command: (Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/').Content
+
+Checked [](), [](), no problems found
+
+Read []()
+
+Created 5 todos
+
+The build points assets at `/fadi-michel-calculator/`, and local development still serves from `/`. I’ll verify the production preview under the repository path as well.
+
+Ran terminal command: npm.cmd run preview -- --host 127.0.0.1 --port 5181 --strictPort
+
+Ran terminal command: @('http://127.0.0.1:5181/fadi-michel-calculator/', 'http://127.0.0.1:5181/fadi-michel-calculator/assets/index-a-T56wLH.js') | ForEach-Object { "$_ : $((Invoke-WebRequest -UseBasicParsing -Uri $_).StatusCode)" }
+
+The preview serves both the page and its JavaScript asset at the repository path. I’ll stop the temporary preview and check the final working tree.
+
+Killed terminal
+
+Ran terminal command: git status --short --untracked-files=all
+
+Only the Vite config and new workflow are changed. Tests, build, local development, and the repository-path preview all passed; the GitHub deployment itself will run after a push to `main`.
+
+
+
+Updated `vite.config.ts` and added the deployment workflow.
+
+All 118 tests and the production build pass. Nothing was committed or pushed. Set the repository’s Pages source to **GitHub Actions** before deployment.
+
+Completed: *Run automated tests and verify build* (1/2)
+
+Made changes.
